@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Profile Pamphlet - AASHU</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-dots" aria-hidden="true"></div>
+
+  <div class="pamphlet">
+    <section class="left" aria-labelledby="intro-heading">
+      <h1 id="intro-heading">Hi There,<br> I'm AASHU <span class="highlight">TIWARI</span></h1>
+      <p class="lead">I Am Into <strong style="color:#b33020;">Web Development</strong></p>
+
+      <div class="actions">
+        <a href="#about" class="cta">About Me ⤵</a>
+        <!-- Resume download button (place a file named AASHU_Resume.pdf in same folder) -->
+        <a href="aashu tiwari (1).pdf" class="resume-btn" download aria-label="Download Aashu Tiwari resume">Download Resume ⤓</a>
+      </div>
+
+      <div class="social" aria-label="Social links">
+        <!-- Replace # with your profile URLs -->
+        <a href="#" title="LinkedIn" aria-label="LinkedIn" rel="noopener noreferrer">in<span class="visually-hidden"> LinkedIn</span></a>
+        <a href="#" title="GitHub" aria-label="GitHub" rel="noopener noreferrer">GH<span class="visually-hidden"> GitHub</span></a>
+        <a href="#" title="Twitter" aria-label="Twitter" rel="noopener noreferrer">tw<span class="visually-hidden"> Twitter</span></a>
+        <a href="#" title="Telegram" aria-label="Telegram" rel="noopener noreferrer">tg<span class="visually-hidden"> Telegram</span></a>
+        <a href="#" title="Instagram" aria-label="Instagram" rel="noopener noreferrer">ig<span class="visually-hidden"> Instagram</span></a>
+      </div>
+
+      <div id="about" class="info-card" style="margin-top:28px;">
+        <h3>About</h3>
+        <p>
+          Passionate web developer building modern responsive web apps using HTML, CSS and JavaScript. Focused on performance, accessibility and delightful UI.
+        </p>
+      </div>
+
+      <div id="education" class="info-card">
+        <h3>Education</h3>
+        <ul class="mini-list" aria-label="Education list">
+          <li><strong>BCA - Computer Science</strong><br/>JS University — 2024</li>
+          <li><strong>Higher Secondary</strong><br/>MMMIC School — 2022</li>
+        </ul>
+      </div>
+
+      <div id="contact" class="info-card">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:tiwariaashu491@gmail.com">tiwariaashu491@gmail.com</a></p>
+        <p>Phone: ‪+91-6386752418‬</p>
+        <p>Location: PRAYAGRAJ, UP, INDIA</p>
+        <p>Resume: <a href="AASHU_Resume.pdf" download rel="noopener">Download PDF</a></p>
+      </div>
+    </section>
+
+    <aside class="right" aria-labelledby="profile-heading">
+      <h2 id="profile-heading" class="visually-hidden">Profile</h2>
+
+      <div class="avatar-wrap" title="AASHU">
+        <!-- Use your high-res avatar; lazy-loading helps previews -->
+        <img src="4.jpg" alt="Portrait of AASHU" loading="lazy" width="640" height="640">
+      </div>
+
+      <div class="info-card" style="width:100%; text-align:left;">
+        <h3>Certificates</h3>
+        <div class="certs" id="cert-gallery" aria-live="polite">
+          <!-- Replace with actual certificate images; keep high DPI files for print -->
+          <img src="1.jpg" alt="" loading="lazy" width="480" height="320">
+          <img src="2.jpg" alt="Certificate 2" loading="lazy" width="480" height="320">
+          <img src="3.jpg" alt="Certificate 3" loading="lazy" width="480" height="320">
+        </div>
+        <p style="margin-top:8px; font-size:12px; color:var(--muted);">Tip: for printing, use high-resolution images (300 DPI) for certificates.</p>
+      </div>
+
+      <div class="info-card" style="width:100%;">
+        <h3>Quick Skills</h3>
+        <p>HTML · CSS · JavaScript · React · Node.js · Git</p>
+        <!-- Quick open link for resume in new tab -->
+        <p style="margin-top:10px;"><a class="info-link" href="aashu tiwari (1).pdf" target="_blank" rel="noopener">Open Resume</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    // If you rename image files, update the <img src="..."> paths above.
+    // Small enhancement: find missing local images and add a subtle placeholder border.
+    document.querySelectorAll('img').forEach(img=>{
+      img.addEventListener('error', ()=> { img.style.opacity = 0.8; img.style.filter = 'grayscale(1)'; });
+    });
+  </script>
+</body>
+</html>
